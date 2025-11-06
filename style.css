@@ -1,0 +1,61 @@
+body{
+    font-family: "Momo Trust Display", sans-serif;
+    margin: 10;
+    background-color: #ffffff95;
+}
+
+h1 {
+  text-align: center;
+  color: #000000;
+}
+
+form {
+  background: rgb(255, 220, 235);
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+fieldset {
+  border: 2px solid #ff0066a2;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #ff0066a2;;
+  padding: 0 10px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  display: block;
+  margin: 20px auto 0;
+  background: #bf054cd0;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff3ba7;
+}
